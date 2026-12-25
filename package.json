@@ -1,0 +1,14 @@
+{
+  "name": "agent-squad",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "20 specialist engineering agent roles, a master router SKILL.md, and a zero-dependency CLI installer for Claude Code, Codex, Cursor, Windsurf, and OpenCode.",
+  "license": "MIT",
+  "bin": {
+    "agent-squad": "./squad.mjs"
+  },
+  "scripts": {
+    "list": "node squad.mjs list",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
